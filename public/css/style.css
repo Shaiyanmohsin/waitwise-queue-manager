@@ -1,0 +1,62 @@
+:root {
+    color-scheme: light;
+    --ink: #263451;
+    --muted: #68758b;
+    --blue: #4968c8;
+    --blue-dark: #344fa5;
+    --sky: #edf2ff;
+    --paper: #fbfcff;
+    --line: #e0e6f3;
+    font-family: Arial, Helvetica, sans-serif;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--paper); color: var(--ink); }
+a { color: inherit; text-decoration: none; }
+.site-header { min-height: 76px; display: flex; align-items: center; justify-content: space-between; gap: 24px; padding: 0 7%; background: #fff; border-bottom: 1px solid var(--line); }
+.brand { display: inline-flex; align-items: center; gap: 10px; font-size: 1.25rem; font-weight: 800; }
+.brand-mark { display: grid; place-items: center; width: 34px; height: 34px; border-radius: 11px; background: var(--blue); color: white; }
+nav { display: flex; gap: 28px; color: var(--muted); font-size: .95rem; }
+nav a:hover { color: var(--blue); }
+.hero { display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: 40px; padding: 76px 9%; background: linear-gradient(120deg, #f0f3ff, #fff); }
+.hero img { display: block; width: 100%; max-width: 520px; justify-self: end; }
+.eyebrow { color: var(--blue); font-size: .75rem; font-weight: 800; letter-spacing: .15em; }
+h1 { max-width: 620px; margin: 14px 0; font-size: clamp(2.5rem, 5vw, 4.4rem); line-height: 1.07; letter-spacing: -.05em; }
+h1 span { color: var(--blue); }
+.hero p:not(.eyebrow), .section-heading > p:last-child { color: var(--muted); line-height: 1.7; }
+.primary-link, .primary-button { display: inline-flex; justify-content: center; align-items: center; border: 0; border-radius: 9px; padding: 13px 20px; background: var(--blue); color: white; font-weight: 700; cursor: pointer; }
+.primary-link { margin-top: 14px; }
+.primary-link:hover, .primary-button:hover { background: var(--blue-dark); }
+.section { padding: 72px 9%; }
+.section-heading { max-width: 650px; margin: 0 auto 32px; text-align: center; }
+h2 { margin: 8px 0; font-size: clamp(1.8rem, 3vw, 2.6rem); letter-spacing: -.035em; }
+.panel { border: 1px solid var(--line); border-radius: 16px; background: #fff; box-shadow: 0 16px 42px rgba(42, 61, 113, .06); }
+.form-panel, .check-panel { display: flex; flex-direction: column; gap: 11px; max-width: 540px; margin: auto; padding: 26px; }
+label { margin-top: 5px; font-size: .9rem; font-weight: 700; }
+input { width: 100%; padding: 13px 14px; border: 1px solid #cfd8ed; border-radius: 8px; background: white; color: var(--ink); font: inherit; }
+input:focus { outline: 3px solid #e0e7ff; border-color: var(--blue); }
+.status-message { min-height: 22px; color: var(--blue-dark); }
+.ticket-card { max-width: 540px; margin: 22px auto 0; padding: 24px; border: 1px dashed #9aaeea; border-radius: 16px; background: var(--sky); text-align: center; }
+.ticket-card span { display: block; color: var(--muted); }
+.ticket-card strong { display: block; margin: 8px; color: var(--blue); font-size: 3.5rem; }
+.status-section, .staff-section { background: #f4f6ff; }
+.status-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; max-width: 700px; margin: auto auto 22px; }
+.stat { padding: 24px; text-align: center; }
+.stat span { display: block; color: var(--muted); }
+.stat strong { display: block; margin-top: 8px; color: var(--blue); font-size: 2.8rem; }
+.inline-form { display: flex; gap: 10px; }
+.inline-form input { flex: 1; min-width: 0; }
+.staff-panel { max-width: 540px; margin: auto; padding: 28px; text-align: center; }
+.staff-panel p { color: var(--muted); }
+footer { display: flex; justify-content: space-between; gap: 20px; padding: 28px 9%; background: #edf2ff; color: var(--muted); }
+[hidden] { display: none !important; }
+@media (max-width: 760px) {
+    .site-header { align-items: flex-start; flex-direction: column; padding: 18px 6%; }
+    nav { flex-wrap: wrap; gap: 16px; }
+    .hero { grid-template-columns: 1fr; padding: 50px 6%; }
+    .hero img { justify-self: center; }
+    .section { padding: 54px 6%; }
+    .status-grid { grid-template-columns: 1fr; }
+    .inline-form { flex-direction: column; }
+    footer { flex-direction: column; padding: 24px 6%; }
+}
