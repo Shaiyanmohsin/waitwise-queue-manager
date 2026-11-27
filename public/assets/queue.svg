@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 470" role="img" aria-labelledby="title desc">
+<title id="title">Organized virtual queue</title><desc id="desc">People waiting beside a ticket display.</desc>
+<rect x="18" y="18" width="584" height="434" rx="34" fill="#e8edff"/>
+<rect x="352" y="75" width="175" height="145" rx="18" fill="#fff" stroke="#4968c8" stroke-width="8"/>
+<text x="439" y="133" font-family="Arial" font-size="23" font-weight="700" text-anchor="middle" fill="#263451">NOW</text>
+<text x="439" y="190" font-family="Arial" font-size="58" font-weight="700" text-anchor="middle" fill="#4968c8">08</text>
+<path d="M80 365h460" stroke="#b4c2ed" stroke-width="12" stroke-linecap="round"/>
+<circle cx="155" cy="205" r="38" fill="#e8b38d"/>
+<path d="M111 352v-66c0-42 20-62 44-62s44 20 44 62v66z" fill="#7292df"/>
+<path d="M120 187c8-36 60-48 79-5-18-12-47-12-79 5" fill="#34415e"/>
+<circle cx="278" cy="231" r="34" fill="#d99d79"/>
+<path d="M239 357v-58c0-39 17-58 39-58s39 19 39 58v58z" fill="#79b69c"/>
+<path d="M245 215c2-31 49-47 68-7-17-10-44-8-68 7" fill="#4b3b39"/>
+<circle cx="493" cy="285" r="29" fill="#e7b18b"/>
+<path d="M460 366v-44c0-33 14-49 33-49s33 16 33 49v44z" fill="#e4bd68"/>
+<path d="M465 274c7-29 47-35 58-4-16-9-37-8-58 4" fill="#4a3b39"/>
+</svg>
